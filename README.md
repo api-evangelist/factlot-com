@@ -64,5 +64,138 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-FactLot — Houston & US Commercial Real Estate (CRE) MCP Server is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://factlot.com/
+FactLot — Houston & US Commercial Real Estate (CRE) MCP Server provides AI‑native intelligence on Houston and U.S. commercial real estate. It offers 150 active Houston commercial property listings, 126,479 nine‑county CAD parcels, detailed tax roll data, and deterministic calculators. The platform exposes a streamable HTTP MCP at https://api.factlot.com/mcp with dozens of tools, and open data feeds for properties and parcels. All data is openly accessible without login, supporting AI agents and developers.
+
+**Areas:** RealEstate · AI · Data · Commercial · Houston
+
+## FactLot — Houston & US Commercial Real Estate (CRE) MCP Server on APIs.io
+
+Everything profiled for FactLot — Houston & US Commercial Real Estate (CRE) MCP Server is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/factlot-com/](https://apis.io/providers/factlot-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Audit API](https://apis.io/apis/factlot-com/factlot-com-audit-api/) — The Audit API from FactLot — Houston & US Commercial Real Estate (CRE) MCP Server, for audit.
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Calc API](https://apis.io/apis/factlot-com/factlot-com-calc-api/) — The Calc API from FactLot — Houston & US Commercial Real Estate (CRE) MCP Server, for calc.
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Comps API](https://apis.io/apis/factlot-com/factlot-com-comps-api/) — The Comps API from FactLot — Houston & US Commercial Real Estate (CRE) MCP Server, for comps.
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Doc API](https://apis.io/apis/factlot-com/factlot-com-doc-api/) — The Doc API from FactLot — Houston & US Commercial Real Estate (CRE) MCP Server, for doc.
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Estoppel API](https://apis.io/apis/factlot-com/factlot-com-estoppel-api/) — The Estoppel API from FactLot — Houston & US Commercial Real Estate (CRE) MCP Server, for estoppel.
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Facts API](https://apis.io/apis/factlot-com/factlot-com-facts-api/) — The Facts API from FactLot — Houston & US Commercial Real Estate (CRE) MCP Server, for facts.
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server ID API](https://apis.io/apis/factlot-com/factlot-com-id-api/) — The Id API from FactLot — Houston & US Commercial Real Estate (CRE) MCP Server, for id.
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Registry API](https://apis.io/apis/factlot-com/factlot-com-registry-api/) — The Registry API from FactLot — Houston & US Commercial Real Estate (CRE) MCP Server, for registry.
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Rent Roll API](https://apis.io/apis/factlot-com/factlot-com-rent-roll-api/) — The Rent Roll API from FactLot — Houston & US Commercial Real Estate (CRE) MCP Server, for rent roll.
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Report API](https://apis.io/apis/factlot-com/factlot-com-report-api/) — The Report API from FactLot — Houston & US Commercial Real Estate (CRE) MCP Server, for report.
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Reports API](https://apis.io/apis/factlot-com/factlot-com-reports-api/) — The Reports API from FactLot — Houston & US Commercial Real Estate (CRE) MCP Server, for reports.
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Rules API](https://apis.io/apis/factlot-com/factlot-com-rules-api/) — The Rules API from FactLot — Houston & US Commercial Real Estate (CRE) MCP Server, for rules.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Agentic Access](https://apis.io/agentic-access/factlot-com/factlot-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server API Rules](https://apis.io/rules/factlot-com/factlot-com-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Authentication](https://apis.io/security/factlot-com/factlot-com-authentication/)
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Domain Security](https://apis.io/security/factlot-com/factlot-com-domain-security/)
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Trust Center](https://apis.io/security/factlot-com/factlot-com-trust-center/)
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Vulnerability Disclosure](https://apis.io/security/factlot-com/factlot-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [FactLot — Houston & US Commercial Real Estate (CRE) MCP Server Plans Pricing](https://apis.io/plans/factlot-com/factlot-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://factlot.com/)
+- [Documentation](https://factlot.com/mcp-server/)
+- [API reference](https://api.factlot.com/mcp)
+- [Pricing](https://factlot.com/pricing/)
+- [Security](https://factlot.com/security/)
+- [Terms of service](https://factlot.com/terms)
+- [Privacy policy](https://factlot.com/privacy)
+- [GitHub](https://github.com/factlot)
+- [Status](https://factlot.com/status/)
+
+## API Evangelist rating
+
+**Kin Score 55.5** — strong · rubric 0.44.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 50.3 |
+| Contract governance | 65.5 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 44.2 |
+| Access clarity | 54.9 |
+
+**Agent readiness 47.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 36.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/factlot-com/](https://apis.io/providers/factlot-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for FactLot — Houston & US Commercial Real Estate (CRE) MCP Server: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/factlot-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
